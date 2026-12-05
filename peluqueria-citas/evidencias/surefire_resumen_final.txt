@@ -1,0 +1,1 @@
+﻿JUnit (mvn clean test, JDK 27, 2026-12-05): Tests run: 189, Failures: 0, Errors: 0, Skipped: 1
