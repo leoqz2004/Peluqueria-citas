@@ -1,0 +1,41 @@
+﻿Evidencia de monitoreo - 2026-12-05 06:52
+
+== Health ==
+{"status":"UP","groups":["liveness","readiness"]}
+
+
+== Metricas (tecnicas y de negocio) ==
+http_server_requests_seconds_count{application="peluqueria-citas",error="none",exception="none",method="GET",outcome="REDIRECTION",status="302",uri="REDIRECTION"} 1
+http_server_requests_seconds_count{application="peluqueria-citas",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/health"} 4
+http_server_requests_seconds_count{application="peluqueria-citas",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/actuator/prometheus"} 1
+http_server_requests_seconds_count{application="peluqueria-citas",error="none",exception="none",method="GET",outcome="SUCCESS",status="200",uri="/login"} 1
+jvm_memory_used_bytes{application="peluqueria-citas",area="heap",id="G1 Eden Space"} 9.0177536E7
+jvm_memory_used_bytes{application="peluqueria-citas",area="heap",id="G1 Old Gen"} 2.3433504E7
+jvm_memory_used_bytes{application="peluqueria-citas",area="heap",id="G1 Survivor Space"} 1.5504776E7
+jvm_memory_used_bytes{application="peluqueria-citas",area="nonheap",id="CodeHeap 'non-nmethods'"} 2014848.0
+jvm_memory_used_bytes{application="peluqueria-citas",area="nonheap",id="CodeHeap 'non-profiled nmethods'"} 5427456.0
+jvm_memory_used_bytes{application="peluqueria-citas",area="nonheap",id="CodeHeap 'profiled nmethods'"} 1.353088E7
+jvm_memory_used_bytes{application="peluqueria-citas",area="nonheap",id="Compressed Class Space"} 2.2391944E7
+jvm_memory_used_bytes{application="peluqueria-citas",area="nonheap",id="Metaspace"} 9.5984936E7
+peluqueria_citas_hoy{application="peluqueria-citas"} 0.0
+peluqueria_citas_por_estado{application="peluqueria-citas",estado="ATENDIDA"} 4.0
+peluqueria_citas_por_estado{application="peluqueria-citas",estado="AUSENTE"} 1.0
+peluqueria_citas_por_estado{application="peluqueria-citas",estado="CANCELADA"} 24.0
+peluqueria_citas_por_estado{application="peluqueria-citas",estado="CONFIRMADA"} 3.0
+peluqueria_citas_por_estado{application="peluqueria-citas",estado="PENDIENTE"} 8.0
+peluqueria_login_correctos_total{application="peluqueria-citas"} 0.0
+peluqueria_login_fallidos_total{application="peluqueria-citas"} 0.0
+peluqueria_mantenimiento_notificaciones_eliminadas_total{application="peluqueria-citas"} 0.0
+peluqueria_notificaciones_por_estado{application="peluqueria-citas",estado="ENVIADA"} 108.0
+peluqueria_notificaciones_por_estado{application="peluqueria-citas",estado="FALLIDA"} 0.0
+peluqueria_notificaciones_por_estado{application="peluqueria-citas",estado="PENDIENTE"} 0.0
+
+
+== Log estructurado JSON (ultimas lineas) ==
+{"@timestamp":"2026-12-05T06:46:21.0941546-05:00","@version":"1","message":"Initializing Spring DispatcherServlet 'dispatcherServlet'","logger_name":"org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]","thread_name":"http-nio-8080-exec-1","level":"INFO","level_value":20000}
+{"@timestamp":"2026-12-05T06:46:21.0951673-05:00","@version":"1","message":"Initializing Servlet 'dispatcherServlet'","logger_name":"org.springframework.web.servlet.DispatcherServlet","thread_name":"http-nio-8080-exec-1","level":"INFO","level_value":20000}
+{"@timestamp":"2026-12-05T06:46:21.0971499-05:00","@version":"1","message":"Completed initialization in 1 ms","logger_name":"org.springframework.web.servlet.DispatcherServlet","thread_name":"http-nio-8080-exec-1","level":"INFO","level_value":20000}
+
+
+== Eventos de seguridad y errores registrados ==
+

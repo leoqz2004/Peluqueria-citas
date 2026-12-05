@@ -1,0 +1,63 @@
+﻿Evidencia de mantenimiento - 2026-12-05 06:52
+
+== Tareas programadas ==
+
+Carpeta: BellaEstilo
+Nombre de host:           LAPTOP-5CKD7VA4
+Nombre de tarea:          BellaEstilo\Backup
+Hora próxima ejecución:   06/12/2026 02:30:00 a. m.
+Estado:                   En cola
+Modo de inicio de sesión: Solo interactivo
+
+Carpeta: BellaEstilo
+Nombre de host:           LAPTOP-5CKD7VA4
+Nombre de tarea:          BellaEstilo\Salud
+Hora próxima ejecución:   05/12/2026 06:54:00 a. m.
+Estado:                   En cola
+Modo de inicio de sesión: Solo interactivo
+
+Carpeta: BellaEstilo
+Nombre de host:           LAPTOP-5CKD7VA4
+Nombre de tarea:          BellaEstilo\LimpiezaLogs
+Hora próxima ejecución:   06/12/2026 03:15:00 a. m.
+Estado:                   En cola
+Modo de inicio de sesión: Solo interactivo
+
+
+== Resultado de la ultima ejecucion (0 = exito) ==
+
+TaskName     LastRunTime               LastTaskResult
+--------     -----------               --------------
+Backup       05/12/2026 06:52:37 a. m.              0
+Salud        05/12/2026 06:52:37 a. m.              0
+LimpiezaLogs 05/12/2026 06:52:37 a. m.              0
+
+
+
+
+== Log de mantenimiento ==
+2026-12-05 06:44:10 [BACKUP] INICIO db=peluqueria_citas tipo=sqlserver
+2026-12-05 06:44:14 [BACKUP] OK archivo=peluqueria_citas_20261205_064410.bak tamano_mb=6.36 retencion_dias=14 eliminados=0
+2026-12-05 06:44:45 [BACKUP] INICIO db=peluqueria_citas tipo=sqlserver
+2026-12-05 06:44:48 [BACKUP] OK archivo=peluqueria_citas_20261205_064445.bak tamano_mb=6.36 retencion_dias=14 eliminados=0
+2026-12-05 06:46:10 [BACKUP] INICIO db=peluqueria_citas tipo=sqlserver
+2026-12-05 06:46:14 [BACKUP] OK archivo=peluqueria_citas_20261205_064610.bak tamano_mb=6.36 retencion_dias=14 eliminados=0
+
+
+== Respaldos con su hash SHA-256 ==
+
+Name                                         Length LastWriteTime            
+----                                         ------ -------------            
+peluqueria_citas_20261205_064410.bak        6672384 05/12/2026 06:44:12 a. m.
+peluqueria_citas_20261205_064410.bak.sha256     104 05/12/2026 06:44:14 a. m.
+peluqueria_citas_20261205_064445.bak        6672384 05/12/2026 06:44:46 a. m.
+peluqueria_citas_20261205_064445.bak.sha256     104 05/12/2026 06:44:48 a. m.
+peluqueria_citas_20261205_064610.bak        6672384 05/12/2026 06:46:12 a. m.
+peluqueria_citas_20261205_064610.bak.sha256     104 05/12/2026 06:46:14 a. m.
+
+
+
+
+== Contenido de un .sha256 ==
+BC47F9AC7AE3D0ED008F53C34EDA33BDAC015C9393E032FE622B4A5926381D1E  peluqueria_citas_20261205_064610.bak
+

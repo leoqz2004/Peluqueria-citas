@@ -1,0 +1,50 @@
+﻿Evidencia de despliegue - 2026-12-05 06:52
+
+== Salud ==
+{"status":"UP","groups":["liveness","readiness"]}
+
+
+== El proceso del puerto 8080 es el de app.pid ==
+True
+
+
+== Proceso ==
+
+   Id ProcessName StartTime                
+   -- ----------- ---------                
+20468 java        05/12/2026 06:46:14 a. m.
+
+
+
+
+== Perfil activo y arranque ==
+2026-12-05T06:46:15.746-05:00  INFO 20468 --- [peluqueria-citas] [           main] p.utp.peluqueria.PeluqueriaApplication   : The following 1 profile is active: "sqlserver"
+2026-12-05T06:46:20.768-05:00  INFO 20468 --- [peluqueria-citas] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-05T06:46:20.783-05:00  INFO 20468 --- [peluqueria-citas] [           main] p.utp.peluqueria.PeluqueriaApplication   : Started PeluqueriaApplication in 5.707 seconds (process running for 6.196)
+
+
+== Versiones desplegadas (releases) y JAR actual ==
+
+Name                                   Length LastWriteTime            
+----                                   ------ -------------            
+anterior_20261205_064614.jar         70110559 31/01/1980 07:00:00 p. m.
+peluqueria-citas-20261205_064448.jar 70110559 31/01/1980 07:00:00 p. m.
+peluqueria-citas-20261205_064614.jar 70110559 31/01/1980 07:00:00 p. m.
+current.jar                          70110559 31/01/1980 07:00:00 p. m.
+
+
+
+
+== Respaldos previos al despliegue ==
+
+Name                                         Length LastWriteTime            
+----                                         ------ -------------            
+peluqueria_citas_20261205_064410.bak        6672384 05/12/2026 06:44:12 a. m.
+peluqueria_citas_20261205_064410.bak.sha256     104 05/12/2026 06:44:14 a. m.
+peluqueria_citas_20261205_064445.bak        6672384 05/12/2026 06:44:46 a. m.
+peluqueria_citas_20261205_064445.bak.sha256     104 05/12/2026 06:44:48 a. m.
+peluqueria_citas_20261205_064610.bak        6672384 05/12/2026 06:46:12 a. m.
+peluqueria_citas_20261205_064610.bak.sha256     104 05/12/2026 06:46:14 a. m.
+
+
+

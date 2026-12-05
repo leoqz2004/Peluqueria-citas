@@ -1,4 +1,4 @@
-# Respaldo programado de la base de datos de Bella Estilo (SQL Server Express por defecto, o MySQL).
+﻿# Respaldo programado de la base de datos de Bella Estilo (SQL Server Express por defecto, o MySQL).
 # Uso:  $env:DB_USER='app_citas'; $env:DB_PASSWORD='...'; .\backup_bd.ps1     (o ENV_FILE, ver _comun.ps1)
 # Variables: DB_TYPE=sqlserver|mysql (sqlserver)  DB_NAME (peluqueria_citas)
 #            DB_SERVER (localhost\SQLEXPRESS, solo SQL Server)  DB_HOST/DB_PORT (solo MySQL)
@@ -27,7 +27,7 @@ try {
         $env:SQLCMDPASSWORD = $clave          # la clave no viaja como argumento
         & sqlcmd -S $servidor -U $usuario -C -b -Q "BACKUP DATABASE [$bd] TO DISK = N'$archivo' WITH INIT, CHECKSUM"
         if ($LASTEXITCODE -ne 0) { throw 'BACKUP DATABASE fallo' }
-        & sqlcmd -S $servidor -U $usuario -C -b -Q "RESTORE VERIFYONLY FROM DISK = N'$archivo' WITH CHECKSUM"
+        & sqlcmd -S $servidor -E -C -b -Q "RESTORE VERIFYONLY FROM DISK = N'$archivo' WITH CHECKSUM"
         if ($LASTEXITCODE -ne 0) { throw 'RESTORE VERIFYONLY fallo' }
     }
     elseif ($tipo -eq 'mysql') {
@@ -58,3 +58,4 @@ finally {
     Remove-Item Env:\SQLCMDPASSWORD -ErrorAction SilentlyContinue
     Remove-Item Env:\MYSQL_PWD -ErrorAction SilentlyContinue
 }
+
